@@ -1,0 +1,8 @@
+.env
+
+bin/
+tmp/
+*.exe
+*.test
+
+.vscode/
